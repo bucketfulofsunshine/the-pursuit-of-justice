@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://64.media.tumblr.com/2579b67919d557365ec40b56489a98ec/f83467379c46b182-72/s500x750/fcb5bb383b53e1f271ff19806b8e473478b94180.pnj" />
-</p>
-
 # The Pursuit of Justice (for BG2EE)
 
 This mod offers an alternate path for parties with a reputation of 14 or higher to complete Dorn's SOA quest *(Resurrection Gorge)* **without** having him as a companion. 
